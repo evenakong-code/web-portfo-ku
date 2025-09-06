@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even Akong - Creative Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+<body class="bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-effect">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-gradient">
+                    Even.dev
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-item px-4 py-2 rounded-lg hover:text-purple-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-item px-4 py-2 rounded-lg hover:text-purple-400 transition-colors">About</a>
+                    <a href="#skills" class="nav-item px-4 py-2 rounded-lg hover:text-purple-400 transition-colors">Skills</a>
+                    <a href="#projects" class="nav-item px-4 py-2 rounded-lg hover:text-purple-400 transition-colors">Projects</a>
+                    <a href="#contact" class="nav-item px-4 py-2 rounded-lg hover:text-purple-400 transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu" class="md:hidden p-2">
+                    <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-nav" class="md:hidden hidden absolute top-full left-0 w-full glass-effect border-t border-gray-700">
+                <div class="px-6 py-4 space-y-2">
+                    <a href="#home" class="block px-4 py-3 rounded-lg hover:bg-purple-500/20 hover:text-purple-400 transition-colors">Home</a>
+                    <a href="#about" class="block px-4 py-3 rounded-lg hover:bg-purple-500/20 hover:text-purple-400 transition-colors">About</a>
+                    <a href="#skills" class="block px-4 py-3 rounded-lg hover:bg-purple-500/20 hover:text-purple-400 transition-colors">Skills</a>
+                    <a href="#projects" class="block px-4 py-3 rounded-lg hover:bg-purple-500/20 hover:text-purple-400 transition-colors">Projects</a>
+                    <a href="#contact" class="block px-4 py-3 rounded-lg hover:bg-purple-500/20 hover:text-purple-400 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen hero-bg flex items-center relative overflow-hidden pt-20">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0">
+            <div class="floating absolute top-20 left-10 w-20 h-20 bg-purple-500/20 rounded-full blur-xl"></div>
+            <div class="floating absolute top-40 right-20 w-32 h-32 bg-blue-500/20 rounded-full blur-xl" style="animation-delay: -2s;"></div>
+            <div class="floating absolute bottom-20 left-1/4 w-24 h-24 bg-pink-500/20 rounded-full blur-xl" style="animation-delay: -4s;"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="fade-in-up">
+                <div class="text-sm text-purple-400 mb-4 font-medium">👋 Hello, I'm</div>
+                <h1 class="text-5xl md:text-7xl font-black mb-6">
+                    Even <span class="text-gradient">Akong</span>
+                </h1>
+                <div class="text-2xl md:text-3xl text-gray-300 mb-8">
+                    <span id="typing-text" class="typing-animation">Creative Developer</span>
+                </div>
+                <p class="text-lg text-gray-400 mb-12 leading-relaxed max-w-lg">
+                    Saya menciptakan pengalaman digital yang memukau dengan menggabungkan kreativitas desain dan teknologi modern. Mari wujudkan ide Anda menjadi kenyataan digital yang luar biasa.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="scrollToSection('projects')" class="bg-gradient-to-r from-purple-600 to-blue-600 px-8 py-4 rounded-full font-semibold hover:shadow-2xl hover:shadow-purple-500/25 transition-all duration-300 transform hover:scale-105">
+                        Lihat Karya Saya
+                    </button>
+                    <button onclick="scrollToSection('contact')" class="border-2 border-purple-500 px-8 py-4 rounded-full font-semibold hover:bg-purple-500 transition-all duration-300">
+                        Hubungi Saya
+                    </button>
+                </div>
+            </div>
+            
+            <div class="fade-in-up relative" style="animation-delay: 0.2s;">
+                <div class="relative w-80 h-80 mx-auto">
+                    <!-- Profile Image Container -->
+                    <div class="fade-in-up relative" style="animation-delay: 0.2s;">
+                <div class="relative w-80 h-80 mx-auto">
+                    <!-- Profile Image Container -->
+                    <div class="w-full h-full rounded-full bg-gradient-to-br from-purple-500 via-blue-500 to-pink-500 p-1 floating">
+                        <div class="w-full h-full rounded-full bg-gray-900 flex items-center justify-center overflow-hidden">
+                            <!-- Placeholder untuk foto -->
+                            <img src="img/fp_evxstudio.id.png" alt="Even Akong" class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                    </div>
+            
+                    <!-- Floating Elements -->
+                    <div class="absolute -top-4 -right-4 w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center text-2xl floating" style="animation-delay: -1s;">
+                        ⚡
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 w-12 h-12 bg-green-400 rounded-full flex items-center justify-center text-xl floating" style="animation-delay: -3s;">
+                        💡
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">About <span class="text-gradient">Me</span></h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-purple-500 to-blue-500 mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-2 fade-in-up">
+                    <h3 class="text-2xl font-bold text-white mb-6">Passionate About Creating Digital Experiences</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed text-lg">
+                        Dengan pengalaman 5+ tahun di industri teknologi, saya berspesialisasi dalam pengembangan web modern dan desain UI/UX yang user-centric. Saya percaya bahwa teknologi terbaik adalah yang tidak terlihat - yang bekerja dengan mulus dan memberikan pengalaman yang intuitif.
+                    </p>
+                    <p class="text-gray-300 mb-8 leading-relaxed text-lg">
+                        Setiap proyek adalah kesempatan untuk belajar sesuatu yang baru dan menciptakan solusi inovatif. Saya selalu mengikuti perkembangan teknologi terbaru dan menerapkan best practices dalam setiap karya yang saya buat.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="glass-effect p-6 rounded-xl text-center card-hover">
+                            <div class="text-3xl font-bold text-purple-400 mb-2">50+</div>
+                            <div class="text-gray-300">Projects Completed</div>
+                        </div>
+                        <div class="glass-effect p-6 rounded-xl text-center card-hover">
+                            <div class="text-3xl font-bold text-blue-400 mb-2">5+</div>
+                            <div class="text-gray-300">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="glass-effect p-8 rounded-2xl">
+                        <h4 class="text-xl font-bold mb-6 text-white">What I Do</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center text-sm">🎨</div>
+                                <span class="text-gray-300">UI/UX Design</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-sm">💻</div>
+                                <span class="text-gray-300">Frontend Development</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-sm">⚙️</div>
+                                <span class="text-gray-300">Backend Development</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center text-sm">📱</div>
+                                <span class="text-gray-300">Mobile Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">My <span class="text-gradient">Skills</span></h2>
+                <p class="text-gray-400 text-lg">Technologies I work with</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in-up">
+                    <h3 class="text-2xl font-bold text-white mb-8">Frontend</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">React / Next.js</span>
+                                <span class="text-purple-400">95%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-purple-500 to-blue-500 h-2 rounded-full" data-width="95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">JavaScript / TypeScript</span>
+                                <span class="text-blue-400">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-blue-500 to-cyan-500 h-2 rounded-full" data-width="90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">CSS / Tailwind</span>
+                                <span class="text-green-400">92%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-green-500 to-emerald-500 h-2 rounded-full" data-width="92%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">Vue.js</span>
+                                <span class="text-emerald-400">85%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-emerald-500 to-teal-500 h-2 rounded-full" data-width="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in-up" style="animation-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold text-white mb-8">Backend & Tools</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">Node.js / Express</span>
+                                <span class="text-yellow-400">88%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-yellow-500 to-orange-500 h-2 rounded-full" data-width="88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">Python / Django</span>
+                                <span class="text-indigo-400">82%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-indigo-500 to-purple-500 h-2 rounded-full" data-width="82%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">MongoDB / PostgreSQL</span>
+                                <span class="text-pink-400">80%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-pink-500 to-rose-500 h-2 rounded-full" data-width="80%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-3">
+                                <span class="text-gray-300 font-medium">Docker / AWS</span>
+                                <span class="text-cyan-400">75%</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="skill-progress bg-gradient-to-r from-cyan-500 to-blue-500 h-2 rounded-full" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-800/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Featured <span class="text-gradient">Projects</span></h2>
+                <p class="text-gray-400 text-lg">Some of my recent work</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card card-hover bg-gray-800 rounded-2xl overflow-hidden fade-in-up">
+                    <div class="relative h-48 bg-gradient-to-br from-purple-500 to-blue-600 overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="url(#ecommerceGrad)"/>
+                            <defs>
+                                <linearGradient id="ecommerceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#8b5cf6"/>
+                                    <stop offset="100%" style="stop-color:#3b82f6"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Modern e-commerce interface -->
+                            <rect x="20" y="20" width="360" height="40" rx="20" fill="white" opacity="0.9"/>
+                            <circle cx="50" cy="40" r="8" fill="#8b5cf6"/>
+                            <rect x="70" y="35" width="100" height="10" rx="5" fill="#8b5cf6"/>
+                            <rect x="320" y="35" width="40" height="10" rx="5" fill="#3b82f6"/>
+                            
+                            <!-- Product cards -->
+                            <rect x="30" y="80" width="100" height="120" rx="12" fill="white" opacity="0.95"/>
+                            <rect x="150" y="80" width="100" height="120" rx="12" fill="white" opacity="0.95"/>
+                            <rect x="270" y="80" width="100" height="120" rx="12" fill="white" opacity="0.95"/>
+                            
+                            <!-- Product images -->
+                            <rect x="40" y="90" width="80" height="60" rx="8" fill="#f3f4f6"/>
+                            <rect x="160" y="90" width="80" height="60" rx="8" fill="#f3f4f6"/>
+                            <rect x="280" y="90" width="80" height="60" rx="8" fill="#f3f4f6"/>
+                            
+                            <!-- Product info -->
+                            <rect x="40" y="160" width="60" height="8" rx="4" fill="#6b7280"/>
+                            <rect x="40" y="175" width="40" height="6" rx="3" fill="#9ca3af"/>
+                            <rect x="40" y="185" width="30" height="10" rx="5" fill="#10b981"/>
+                        </svg>
+                        <div class="project-overlay absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-4xl mb-4">🛒</div>
+                                <div class="text-white font-semibold">E-Commerce Website</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">E-Commerce Website</h3>
+                        <p class="text-gray-400 mb-4">Website toko online modern dengan fitur lengkap seperti katalog produk, keranjang belanja, dan sistem pembayaran.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-blue-500/20 text-blue-300 rounded-full text-sm">Next.js</span>
+                            <span class="px-3 py-1 bg-green-500/20 text-green-300 rounded-full text-sm">Tailwind</span>
+                        </div>
+                        <div class="flex flex-col space-y-2">
+                            <button onclick="window.open('#', '_blank')" class="w-full bg-gradient-to-r from-purple-600 to-blue-600 text-white py-2 px-4 rounded-lg text-center font-medium hover:shadow-lg transition-all">
+                                🌐 Live Demo
+                            </button>
+                            <button onclick="orderProject('ecommerce')" class="w-full bg-gradient-to-r from-green-600 to-emerald-600 text-white py-2 px-4 rounded-lg text-center font-medium hover:shadow-lg transition-all">
+                                💬 Pesan Website Ini
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card card-hover bg-gray-800 rounded-2xl overflow-hidden fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="relative h-48 bg-gradient-to-br from-green-500 to-teal-600 overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="url(#companyGrad)"/>
+                            <defs>
+                                <linearGradient id="companyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#10b981"/>
+                                    <stop offset="100%" style="stop-color:#0d9488"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Company website layout -->
+                            <rect x="20" y="20" width="360" height="260" rx="12" fill="white" opacity="0.95"/>
+                            
+                            <!-- Header -->
+                            <rect x="30" y="30" width="340" height="50" rx="8" fill="#10b981"/>
+                            <circle cx="60" cy="55" r="12" fill="white"/>
+                            <rect x="80" y="50" width="80" height="6" rx="3" fill="white" opacity="0.9"/>
+                            <rect x="80" y="60" width="60" height="4" rx="2" fill="white" opacity="0.7"/>
+                            <rect x="280" y="45" width="80" height="20" rx="10" fill="white" opacity="0.2"/>
+                            
+                            <!-- Hero section -->
+                            <rect x="40" y="100" width="320" height="80" rx="8" fill="#f8fafc"/>
+                            <rect x="50" y="115" width="150" height="12" rx="6" fill="#10b981"/>
+                            <rect x="50" y="135" width="200" height="6" rx="3" fill="#6b7280"/>
+                            <rect x="50" y="145" width="180" height="6" rx="3" fill="#6b7280"/>
+                            <rect x="50" y="160" width="80" height="15" rx="7" fill="#10b981"/>
+                            
+                            <!-- Services grid -->
+                            <rect x="40" y="200" width="100" height="60" rx="8" fill="#f1f5f9"/>
+                            <rect x="150" y="200" width="100" height="60" rx="8" fill="#f1f5f9"/>
+                            <rect x="260" y="200" width="100" height="60" rx="8" fill="#f1f5f9"/>
+                            
+                            <!-- Service icons -->
+                            <circle cx="90" cy="220" r="8" fill="#10b981"/>
+                            <circle cx="200" cy="220" r="8" fill="#10b981"/>
+                            <circle cx="310" cy="220" r="8" fill="#10b981"/>
+                            
+                            <!-- Service titles -->
+                            <rect x="50" y="235" width="80" height="4" rx="2" fill="#374151"/>
+                            <rect x="160" y="235" width="80" height="4" rx="2" fill="#374151"/>
+                            <rect x="270" y="235" width="80" height="4" rx="2" fill="#374151"/>
+                            
+                            <rect x="50" y="245" width="60" height="3" rx="1.5" fill="#6b7280"/>
+                            <rect x="160" y="245" width="70" height="3" rx="1.5" fill="#6b7280"/>
+                            <rect x="270" y="245" width="65" height="3" rx="1.5" fill="#6b7280"/>
+                        </svg>
+                        <div class="project-overlay absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-4xl mb-4">🏢</div>
+                                <div class="text-white font-semibold">Company Website</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">Company Profile Website</h3>
+                        <p class="text-gray-400 mb-4">Website company profile profesional dengan desain modern, responsive, dan fitur lengkap untuk bisnis.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-green-500/20 text-green-300 rounded-full text-sm">HTML5</span>
+                            <span class="px-3 py-1 bg-blue-500/20 text-blue-300 rounded-full text-sm">CSS3</span>
+                            <span class="px-3 py-1 bg-yellow-500/20 text-yellow-300 rounded-full text-sm">JavaScript</span>
+                        </div>
+                        <div class="flex flex-col space-y-2">
+                            <button onclick="window.open('#', '_blank')" class="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white py-2 px-4 rounded-lg text-center font-medium hover:shadow-lg transition-all">
+                                🌐 Live Demo
+                            </button>
+                            <button onclick="orderProject('company')" class="w-full bg-gradient-to-r from-green-600 to-emerald-600 text-white py-2 px-4 rounded-lg text-center font-medium hover:shadow-lg transition-all">
+                                💬 Pesan Website Ini
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card card-hover bg-gray-800 rounded-2xl overflow-hidden fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="relative h-48 bg-gradient-to-br from-pink-500 to-rose-600 overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="300" fill="url(#portfolioGrad2)"/>
+                            <defs>
+                                <linearGradient id="portfolioGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ec4899"/>
+                                    <stop offset="100%" style="stop-color:#f43f5e"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Personal portfolio layout -->
+                            <rect x="20" y="20" width="360" height="260" rx="12" fill="white" opacity="0.95"/>
+                            
+                            <!-- Header with profile -->
+                            <circle cx="200" cy="70" r="25" fill="#ec4899"/>
+                            <rect x="150" y="105" width="100" height="8" rx="4" fill="#ec4899"/>
+                            <rect x="170" y="120" width="60" height="5" rx="2.5" fill="#6b7280"/>
+                            
+                            <!-- Navigation -->
+                            <rect x="120" y="145" width="40" height="4" rx="2" fill="#ec4899"/>
+                            <rect x="170" y="145" width="35" height="4" rx="2" fill="#9ca3af"/>
+                            <rect x="215" y="145" width="45" height="4" rx="2" fill="#9ca3af"/>
+                            <rect x="270" y="145" width="38" height="4" rx="2" fill="#9ca3af"/>
+                            
+                            <!-- Portfolio grid -->
+                            <rect x="40" y="165" width="90" height="50" rx="6" fill="#f8fafc"/>
+                            <rect x="140" y="165" width="90" height="50" rx="6" fill="#f8fafc"/>
+                            <rect x="240" y="165" width="90" height="50" rx="6" fill="#f8fafc"/>
+                            
+                            <!-- Project previews -->
+                            <rect x="45" y="170" width="80" height="30" rx="4" fill="#f1f5f9"/>
+                            <rect x="145" y="170" width="80" height="30" rx="4" fill="#f1f5f9"/>
+                            <rect x="245" y="170" width="80" height="30" rx="4" fill="#f1f5f9"/>
+                            
+                            <!-- Project titles -->
+                            <rect x="45" y="205" width="50" height="3" rx="1.5" fill="#374151"/>
+                            <rect x="145" y="205" width="45" height="3" rx="1.5" fill="#374151"/>
+                            <rect x="245" y="205" width="55" height="3" rx="1.5" fill="#374151"/>
+                            
+                            <!-- Skills section -->
+                            <rect x="40" y="230" width="320" height="35" rx="6" fill="#fef2f2"/>
+                            <rect x="50" y="240" width="60" height="4" rx="2" fill="#ec4899"/>
+                            <rect x="50" y="250" width="80" height="3" rx="1.5" fill="#6b7280"/>
+                            <rect x="50" y="257" width="70" height="3" rx="1.5" fill="#6b7280"/>
+                        </svg>
+                        <div class="project-overlay absolute inset-0 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-4xl mb-4">👨‍💻</div>
+                                <div class="text-white font-semibold">Personal Portfolio</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-3">Personal Portfolio Website</h3>
+                        <p class="text-gray-400 mb-4">Website portfolio personal yang elegan dengan showcase project, skills, dan contact form yang menarik.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-pink-500/20 text-pink-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-sm">Tailwind</span>
+                            <span class="px-3 py-1 bg-yellow-500/20 text-yellow-300 rounded-full text-sm">Framer Motion</span>
+                        </div>
+                        <div class="flex flex-col space-y-2">
+                            <button onclick="window.open('#', '_blank')" class="w-full bg-gradient-to-r from-pink-600 to-rose-600 text-white py-2 px-4 rounded-lg text-center font-medium hover:shadow-lg transition-all">
+                                🌐 Live Demo
+                            </button>
+                            <button onclick="orderProject('portfolio')" class="w-full bg-gradient-to-r from-green-600 to-emerald-600 text-white py-2 px-4 rounded-lg text-center font-medium hover:shadow-lg transition-all">
+                                💬 Pesan Website Ini
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900 relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0">
+            <div class="floating absolute top-20 left-10 w-32 h-32 bg-purple-500/10 rounded-full blur-xl"></div>
+            <div class="floating absolute bottom-20 right-10 w-40 h-40 bg-blue-500/10 rounded-full blur-xl" style="animation-delay: -3s;"></div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Let's Work <span class="text-gradient">Together</span></h2>
+                <p class="text-gray-400 text-lg">Ready to bring your ideas to life?</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="fade-in-up">
+                    <h3 class="text-2xl font-bold text-white mb-8">Get In Touch</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4 glass-effect p-4 rounded-xl">
+                            <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full flex items-center justify-center">
+                                <span class="text-xl">📧</span>
+                            </div>
+                            <div>
+                                <div class="text-white font-medium">Email</div>
+                                <div class="text-gray-400">a.aventusakong@gmail.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4 glass-effect p-4 rounded-xl">
+                            <div class="w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-full flex items-center justify-center">
+                                <span class="text-xl">📱</span>
+                            </div>
+                            <div>
+                                <div class="text-white font-medium">Phone</div>
+                                <div class="text-gray-400">+62 812-3449-2245</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4 glass-effect p-4 rounded-xl">
+                            <div class="w-12 h-12 bg-gradient-to-r from-pink-500 to-rose-500 rounded-full flex items-center justify-center">
+                                <span class="text-xl">📍</span>
+                            </div>
+                            <div>
+                                <div class="text-white font-medium">Location</div>
+                                <div class="text-gray-400">Malang, Indonesia</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h4 class="text-lg font-medium text-white mb-6">Follow Me</h4>
+                        <div class="flex space-x-4">
+                            <button class="social-icon w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-700 rounded-full flex items-center justify-center hover:shadow-lg hover:shadow-blue-500/25">
+                                <span class="text-xl">💼</span>
+                            </button>
+                            <button class="social-icon w-12 h-12 bg-gradient-to-r from-sky-500 to-sky-600 rounded-full flex items-center justify-center hover:shadow-lg hover:shadow-sky-500/25">
+                                <span class="text-xl">🐦</span>
+                            </button>
+                            <button class="social-icon w-12 h-12 bg-gradient-to-r from-pink-600 to-pink-700 rounded-full flex items-center justify-center hover:shadow-lg hover:shadow-pink-500/25">
+                                <span class="text-xl">📷</span>
+                            </button>
+                            <button class="social-icon w-12 h-12 bg-gradient-to-r from-purple-600 to-purple-700 rounded-full flex items-center justify-center hover:shadow-lg hover:shadow-purple-500/25">
+                                <span class="text-xl">🎨</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in-up" style="animation-delay: 0.2s;">
+                    <form class="glass-effect rounded-2xl p-8 space-y-6">
+                        <div>
+                            <label class="block text-white font-medium mb-3">Name</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-800/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition-all" placeholder="Your Name">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-white font-medium mb-3">Email</label>
+                            <input type="email" class="w-full px-4 py-3 bg-gray-800/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition-all" placeholder="your@email.com">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-white font-medium mb-3">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 bg-gray-800/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500 transition-all resize-none" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-blue-600 py-3 rounded-xl font-semibold hover:shadow-2xl hover:shadow-purple-500/25 transition-all duration-300 transform hover:scale-105">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-500">© 2025 Even Akong. Crafted with ❤️ in Flores, Indonesia</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Project Details -->
+    <div id="projectModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-effect rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 id="modalTitle" class="text-2xl font-bold text-white"></h3>
+                    <button onclick="closeModal()" class="text-gray-400 hover:text-white transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div id="modalContent" class="text-gray-300 space-y-4">
+                    <!-- Content will be inserted here -->
+                </div>
+                <div class="mt-8 flex space-x-4">
+                    <button onclick="closeModal()" class="flex-1 bg-gradient-to-r from-purple-600 to-blue-600 text-white py-3 rounded-lg font-medium hover:shadow-lg transition-all">
+                        Close
+                    </button>
+                    <button onclick="scrollToSection('contact'); closeModal();" class="flex-1 border border-purple-500 text-purple-400 py-3 rounded-lg font-medium hover:bg-purple-500 hover:text-white transition-all">
+                        Discuss Project
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97ac7eba82b66045',t:'MTc1NzE0NjI4MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
